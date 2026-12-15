@@ -5387,6 +5387,10 @@ a.uf-submit { display: inline-block; text-decoration: none; }
 body.uf-soon .t-store__prod-popup__btn-wrapper {
   flex-wrap: wrap;
 }
+/* При предзаказе нулевой остаток не означает, что размер распродан. */
+body.uf-soon #uf-size-stock-note.uf-out {
+  display: none !important;
+}
 body.uf-soon .uf-soon-note {
   flex: 1 1 100%;
   margin-top: 12px;
